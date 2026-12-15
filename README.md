@@ -1,5 +1,4 @@
-# aws-terraform-portfolio
-Terraformを用いたAWSマルチAZ・3層アーキテクチャの構築（作成中）
+# TerraformによるAWSインフラ構築（作成中）
 
 ## 概要
 
@@ -23,4 +22,4 @@ Terraformを用いて、AWS上にマルチAZ・3層アーキテクチャを構�
 
 ## 進捗状況
 
-現在、構成図作成及び設定値の整理を行い、Terraformによる実装を行っています。
+現在、構成図の作成および設定値の整理を行い、Terraformによる実装を進めています。
