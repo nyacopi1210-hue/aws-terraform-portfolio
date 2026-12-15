@@ -19,6 +19,7 @@ Terraformを用いて、AWS上にマルチAZ・3層アーキテクチャを構�
 - Git / GitHub
 
 ## 構成図
+![AWS構成図](architecture.png)
 
 ## 進捗状況
 
