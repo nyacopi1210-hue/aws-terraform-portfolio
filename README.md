@@ -5,7 +5,8 @@
 Terraformを用いて、AWS上にマルチAZ・3層アーキテクチャを構築するポートフォリオです。
 
 以前構築したAWS環境をIaC（Infrastructure as Code）によってコード化し、インフラ構築の自動化と再現性の向上を目指します。
-※ 以前構築したAWS環境については、[こちら]([前回のURL](https://github.com/nyacopi1210-hue/portfolio))をご参照ください。
+
+※ AWSマネジメントコンソールを使用して構築した環境については、[こちら](https://github.com/nyacopi1210-hue/portfolio)をご参照ください。
 
 ## 改善点
 
